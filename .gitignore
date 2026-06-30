@@ -1,0 +1,27 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.env
+
+# Alembic cache
+backend/alembic/__pycache__/
+
+# Expo / React Native
+mobile/node_modules/
+mobile/.expo/
+mobile/.expo-shared/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Python cache
+*.pyc
